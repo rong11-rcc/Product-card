@@ -1,10 +1,15 @@
 .container{
+    width: 100%;
     background: #c9b9b9;
     font-family: Arial;
-    display: flex;
+    /* display: flex; */
     justify-content: center;
     align-items: center;
     height: 100vh;
+    /* add */
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+    gap: 20px;
 }
 .card{
     background-color: white;
@@ -12,7 +17,7 @@
     padding: 20px;
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
     border-radius: 20px;
-    margin: 10px;
+    margin: 20px;
 }
 
 .card img {
